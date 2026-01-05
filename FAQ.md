@@ -3,7 +3,7 @@
 ## SETUP
 
 ### What type of systems can MetaDetector run on?
-MetaDetector has been written and tested on Linux systems only
+MetaDetector has been installed and tested on Linux systems only
 
 ### What software must be installed prior to installation?
 To run MetaDetector, you will need SLURM and mamba pre-installed on your system. Additionally, MEGAN is needed to visualize the .daa outputs.
