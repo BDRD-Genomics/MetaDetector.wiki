@@ -6,7 +6,7 @@
 MetaDetector has been installed and tested on Linux systems only
 
 ### What software must be installed prior to installation?
-To run MetaDetector, you will need SLURM and mamba pre-installed on your system. Additionally, MEGAN is needed to visualize the .daa outputs.
+To run MetaDetector, you will need [SLURM](https://slurm.schedmd.com/quickstart_admin.html) and [Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html) pre-installed on your system. Additionally, [MEGAN](https://software-ab.cs.uni-tuebingen.de/download/megan7/welcome.html) is needed to visualize the .daa outputs.
 
 ## DATA TYPES
 
