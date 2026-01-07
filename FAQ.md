@@ -21,7 +21,7 @@ Test data were selected to exemplify use of both pipelines for two use cases as 
 ## ANALYSIS
 
 ### What outputs are provided?
-The primary outputs include assembled contigs and meganized .daa files for taxonomic classification.
+Primary outputs from MetaDetector are `[SampleName]_contigs.daa` and `[SampleName]_reads.daa` files. These files can be opened with Megan7 and further analysis may be performed there. 
 
 ### What sorts of data has MetaDetector been used for?
 MetaDetector is useful for varying complexities, ranging from pure viral or bacterial isolates through clinical samples such as nasal swab or serum, as well as complex environmental samples such as homogenized insect. Below are several published examples which utilized MetaDetector as part of the analysis pipeline.
