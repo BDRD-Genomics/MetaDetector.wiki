@@ -9,13 +9,13 @@
 * Creating and activating this environment should provide all of the appropriate packages required for setting up and running Metadetector
 * If not already installed, Mamba can be installed here: https://conda-forge.org/download/
 
-## Installing Databases
+## Installing databases
 
 * Please refer to databases/README for database installation
 * The previous step, setting up the conda environment, must be completed prior to database installation
 * The steps outlined in the databases/README should be followed and completed prior to completing any further steps in the README
 
-## Setting Paths
+## Setting paths
 
 * Paths to various directories used in MetaDetector are saved in the md.config file
 * The md.config file should be located in the same directory as the scripts used to run MetaDetector
