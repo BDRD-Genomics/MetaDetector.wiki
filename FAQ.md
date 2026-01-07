@@ -3,7 +3,7 @@
 ## SETUP
 
 ### What type of systems can MetaDetector run on?
-MetaDetector has been installed and tested on Linux systems only
+MetaDetector has been installed and tested on **Linux** systems only.
 
 ### What software must be installed prior to installation?
 To run MetaDetector, you will need [SLURM](https://slurm.schedmd.com/quickstart_admin.html) and [Mamba](https://conda-forge.org/download/) pre-installed on your system. Additionally, [MEGAN](https://software-ab.cs.uni-tuebingen.de/download/megan7/welcome.html) is needed to visualize the .daa outputs.
@@ -11,7 +11,7 @@ To run MetaDetector, you will need [SLURM](https://slurm.schedmd.com/quickstart_
 ## DATA TYPES
 
 ### What input formats does MetaDetector support?
-MetaDetector allows users to input short reads, long reads, and hybrid datasets (short and long reads) in FASTQ format
+MetaDetector allows users to input short reads, long reads, and hybrid datasets (short and long reads) in FASTQ format.
 
 ### Where can I find test data?
 Test data were selected to exemplify use of both pipelines for two use cases as follows:
@@ -21,7 +21,7 @@ Test data were selected to exemplify use of both pipelines for two use cases as 
 ## ANALYSIS
 
 ### What outputs are provided?
-The primary outputs include assembled contigs and meganized .daa files for taxonomic classification
+The primary outputs include assembled contigs and meganized .daa files for taxonomic classification.
 
 ### What sorts of data has MetaDetector been used for?
 MetaDetector is useful for varying complexities, ranging from pure viral or bacterial isolates through clinical samples such as nasal swab or serum, as well as complex environmental samples such as homogenized insect. Below are several published examples which utilized MetaDetector as part of the analysis pipeline.
